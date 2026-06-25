@@ -1,0 +1,7 @@
+config.json
+config.old.json
+deadlines.db
+deadline-notifier
+bits-deadline-linux
+tmp/
+.DS_Store
